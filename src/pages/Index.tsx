@@ -317,21 +317,21 @@ const Index = () => {
             <h3 className="text-2xl font-bold text-primary mb-8 text-center">
               Leadership
             </h3>
-            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="grid grid-cols-2 gap-2 sm:gap-4 max-w-2xl mx-auto">
               {leaders.map((leader) => (
-                <PlayerCard key={leader.name} {...leader} isLeader />
+                <PlayerCard key={leader.name} {...leader} variant="compact" />
               ))}
             </div>
           </div>
 
-          {/* Players Grid */}
+          {/* Players Grid — 3 per row on mobile (name only), 4 per row on desktop */}
           <div>
             <h3 className="text-2xl font-bold text-secondary mb-8 text-center">
               Elite Squad
             </h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-3 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4">
               {players.map((player) => (
-                <PlayerCard key={player.name} {...player} />
+                <PlayerCard key={player.name} {...player} variant="mini" />
               ))}
             </div>
           </div>

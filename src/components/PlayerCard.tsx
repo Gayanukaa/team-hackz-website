@@ -19,7 +19,35 @@ interface PlayerCardProps {
   stats: PlayerStats;
   role?: string;
   isLeader?: boolean;
+  /**
+   * Mobile layout variant (desktop is unaffected):
+   * - "default": full card with tagline
+   * - "compact": smaller card, tagline hidden on mobile (2 per row)
+   * - "mini": small tile, name only on mobile (3 per row)
+   */
+  variant?: "default" | "compact" | "mini";
 }
+
+const variantStyles = {
+  default: {
+    card: "min-h-[300px]",
+    padding: "p-4",
+    name: "text-xl",
+    tagline: "",
+  },
+  compact: {
+    card: "min-h-[220px] sm:min-h-[300px]",
+    padding: "p-3 sm:p-4",
+    name: "text-base sm:text-xl",
+    tagline: "hidden sm:block",
+  },
+  mini: {
+    card: "min-h-[150px] sm:min-h-[300px]",
+    padding: "p-2 sm:p-4",
+    name: "text-sm sm:text-xl",
+    tagline: "hidden sm:block",
+  },
+};
 
 const PlayerCard = ({
   name,
@@ -28,13 +56,15 @@ const PlayerCard = ({
   stats,
   role,
   isLeader = false,
+  variant = "default",
 }: PlayerCardProps) => {
   const [isHovered, setIsHovered] = useState(false);
+  const v = variantStyles[variant];
 
   return (
     <Card
       className={`relative overflow-hidden bg-card border-2 border-border transition-all duration-300 group cursor-pointer ${
-        isLeader ? "min-h-[400px]" : "min-h-[300px]"
+        isLeader ? "min-h-[400px]" : v.card
       }`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -50,9 +80,13 @@ const PlayerCard = ({
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent opacity-80" />
 
         {/* Name, tagline, and role - always visible */}
-        <div className="absolute bottom-0 left-0 right-0 p-4 z-10">
-          <h3 className="text-xl font-bold text-foreground mb-1">{name}</h3>
-          <p className="text-xs text-primary italic mb-1">"{tagline}"</p>
+        <div className={`absolute bottom-0 left-0 right-0 z-10 ${v.padding}`}>
+          <h3 className={`${v.name} font-bold text-foreground mb-1 truncate`}>
+            {name}
+          </h3>
+          <p className={`text-xs text-primary italic mb-1 ${v.tagline}`}>
+            "{tagline}"
+          </p>
           {role && (
             <p className="text-xs text-muted-foreground uppercase tracking-wider">
               {role}
