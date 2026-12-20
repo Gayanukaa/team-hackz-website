@@ -82,6 +82,18 @@ const Index = () => {
 
   const players = [
     {
+      name: "Zozzflank",
+      tagline: "Strikes fast, disappears faster.",
+      image: playerZozzflank,
+      stats: { kd: 3.5, kills: 2340, mpMatches: 14, brMatches: 11 },
+    },
+    {
+      name: "Teddy",
+      tagline: "Soft name, hard eliminations.",
+      image: playerTeddy,
+      stats: { kd: 3.3, kills: 2050, mpMatches: 12, brMatches: 9 },
+    },
+    {
       name: "Lex",
       tagline: "Leads the charge, plans victory",
       image: playerLex,
@@ -100,22 +112,16 @@ const Index = () => {
       stats: { kd: 3.2, kills: 1980, mpMatches: 15, brMatches: 10 },
     },
     {
-      name: "Stacy",
-      tagline: "Voice of focus under fire",
-      image: playerStacey,
-      stats: { managedCompetitions: 12, wins: 7, experience: "3 Years" },
-    },
-    {
-      name: "Satan",
-      tagline: "Turns cover into storm zones.",
-      image: playerSatan,
-      stats: { kd: 4.4, kills: 3540, mpMatches: 27, brMatches: 19 },
-    },
-    {
       name: "Professor",
       tagline: "Plans battles like solving puzzles",
       image: playerProfessor,
       stats: { kd: 3.7, kills: 2630, mpMatches: 19, brMatches: 14 },
+    },
+    {
+      name: "Stacy",
+      tagline: "Voice of focus under fire",
+      image: playerStacey,
+      stats: { managedCompetitions: 12, wins: 7, experience: "3 Years" },
     },
     {
       name: "Jony",
@@ -124,25 +130,19 @@ const Index = () => {
       stats: { kd: 3.4, kills: 2210, mpMatches: 16, brMatches: 13 },
     },
     {
+      name: "Satan",
+      tagline: "Turns cover into storm zones.",
+      image: playerSatan,
+      stats: { kd: 4.4, kills: 3540, mpMatches: 27, brMatches: 19 },
+    },
+    {
       name: "Thejaa",
       tagline: "Silent aim, loud impact.",
       image: playerThejaa,
       stats: { kd: 3.8, kills: 2560, mpMatches: 17, brMatches: 15 },
     },
     {
-      name: "Zozzflank",
-      tagline: "Strikes fast, disappears faster.",
-      image: playerZozzflank,
-      stats: { kd: 3.5, kills: 2340, mpMatches: 14, brMatches: 11 },
-    },
-    {
-      name: "Teddy",
-      tagline: "Soft name, hard eliminations.",
-      image: playerTeddy,
-      stats: { kd: 3.3, kills: 2050, mpMatches: 12, brMatches: 9 },
-    },
-    {
-      name: "TYZAR",
+      name: "Tyzar",
       tagline: "Rules the lobby with an iron aim.",
       image: playerTyzar,
       stats: {},
@@ -166,7 +166,7 @@ const Index = () => {
       stats: {},
     },
     {
-      name: "KAI",
+      name: "Kai",
       tagline: "One stare, one squad wipe.",
       image: playerKai,
       stats: {},
@@ -372,7 +372,7 @@ const Index = () => {
             Watch our best moments in action
           </p>
 
-          <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
             <div className="relative group">
               <div className="aspect-video rounded-lg overflow-hidden border-2 border-primary/30 hover:border-primary transition-all duration-300 glow-red">
                 <iframe
@@ -401,6 +401,17 @@ const Index = () => {
                   className="w-full h-full"
                   src="https://www.youtube.com/embed/wXAQ57sSza4?start=22496"
                   title="Team Hackz Highlight 3"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+            <div className="relative group">
+              <div className="aspect-video rounded-lg overflow-hidden border-2 border-primary/30 hover:border-primary transition-all duration-300 glow-red">
+                <iframe
+                  className="w-full h-full"
+                  src="https://www.youtube.com/embed/qCQIzqwCyQ4?start=21789"
+                  title="Team Hackz Highlight 4"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 />
