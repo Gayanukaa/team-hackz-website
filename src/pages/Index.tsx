@@ -138,7 +138,13 @@ const Index = () => {
       stats: { kd: 4.4, kills: 3540, mpMatches: 27, brMatches: 19 },
     },
     {
-      name: "Thejaa",
+      name: "Kai",
+      tagline: "One stare, one squad wipe.",
+      image: playerKai,
+      stats: {},
+    },
+    {
+      name: "Tjay",
       tagline: "Silent aim, loud impact.",
       image: playerThejaa,
       stats: { kd: 3.8, kills: 2560, mpMatches: 17, brMatches: 15 },
@@ -165,12 +171,6 @@ const Index = () => {
       name: "Sukuna",
       tagline: "Every lobby is cursed ground.",
       image: playerSukuna,
-      stats: {},
-    },
-    {
-      name: "Kai",
-      tagline: "One stare, one squad wipe.",
-      image: playerKai,
       stats: {},
     },
     {
