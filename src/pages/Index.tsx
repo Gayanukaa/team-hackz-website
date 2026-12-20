@@ -15,6 +15,8 @@ import CompetitionCard from "@/components/CompetitionCard";
 
 import teamLogo from "@/assets/team-logo.png";
 import heroBg from "@/assets/hero-bg.jpg";
+import operationHackzTeaser from "@/assets/operation-hackz-teaser.mp4";
+import operationHackzPoster from "@/assets/operation-hackz-poster.jpg";
 import playerLex from "@/assets/player-lex.jpg";
 import playerStacey from "@/assets/player-stacey.jpg";
 import playerDante from "@/assets/player-dante.jpg";
@@ -296,6 +298,62 @@ const Index = () => {
             <br />
             We live to compete, and we dominate every match we enter.
           </p>
+        </div>
+      </section>
+
+      {/* Operation Hackz 1.0 Event Section */}
+      <section
+        id="operation-hackz"
+        className="py-20 px-4 bg-gradient-to-b from-background via-[#141a10] to-background"
+      >
+        <div className="container mx-auto max-w-5xl">
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+            <div className="mx-auto w-full max-w-sm">
+              <div className="rounded-lg overflow-hidden border-2 border-[#e0b240]/50 shadow-[0_0_30px_rgba(224,178,64,0.25)]">
+                <video
+                  className="w-full h-auto block"
+                  src={operationHackzTeaser}
+                  poster={operationHackzPoster}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  aria-label="Operation Hackz 1.0 teaser"
+                />
+              </div>
+            </div>
+
+            <div className="text-center md:text-left">
+              <p className="inline-block border border-[#e0b240] text-[#e0b240] text-xs tracking-[0.3em] uppercase px-3 py-1 mb-4">
+                Signal detected · Recruiting
+              </p>
+              <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-2">
+                OPERATION <span className="text-[#e0b240]">HACKZ</span> 1.0
+              </h2>
+              <p className="text-sm tracking-[0.3em] text-muted-foreground uppercase mb-6">
+                CODM Draft Tournament
+              </p>
+              <p className="text-lg text-foreground/90 leading-relaxed mb-6">
+                Four squads. One draft. Which one will you be deployed to?
+                Details dropping soon, so stay locked in.
+              </p>
+              <div className="grid grid-cols-4 gap-2 max-w-md mx-auto md:mx-0">
+                {["Alpha", "Beta", "Gamma", "Delta"].map((squad, i) => (
+                  <div
+                    key={squad}
+                    className="border border-[#5a6b3a] bg-[#2a3520]/60 px-2 py-2 text-left"
+                  >
+                    <p className="text-[10px] tracking-widest text-muted-foreground">
+                      SQUAD 0{i + 1}
+                    </p>
+                    <p className="text-sm sm:text-base font-bold text-foreground uppercase">
+                      {squad}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
