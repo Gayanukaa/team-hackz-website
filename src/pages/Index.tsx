@@ -329,7 +329,7 @@ const Index = () => {
             <h3 className="text-2xl font-bold text-secondary mb-8 text-center">
               Elite Squad
             </h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {players.map((player) => (
                 <PlayerCard key={player.name} {...player} />
               ))}

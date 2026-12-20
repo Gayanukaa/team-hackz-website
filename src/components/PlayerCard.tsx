@@ -50,9 +50,9 @@ const PlayerCard = ({
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent opacity-80" />
 
         {/* Name, tagline, and role - always visible */}
-        <div className="absolute bottom-0 left-0 right-0 p-6 z-10">
-          <h3 className="text-2xl font-bold text-foreground mb-1">{name}</h3>
-          <p className="text-sm text-primary italic mb-1">"{tagline}"</p>
+        <div className="absolute bottom-0 left-0 right-0 p-4 z-10">
+          <h3 className="text-xl font-bold text-foreground mb-1">{name}</h3>
+          <p className="text-xs text-primary italic mb-1">"{tagline}"</p>
           {role && (
             <p className="text-xs text-muted-foreground uppercase tracking-wider">
               {role}
